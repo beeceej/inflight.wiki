@@ -2,4 +2,4 @@
 | Page | ABC |
 |------|-----|
 |🏠 | [Architecture](Architecture)|
-|🏠 | [index](Architecture/index)|
+|🏠 | | [index](Architecture/index)|
