@@ -1,2 +1,3 @@
-🏠 - [Architecture](Architecture)
-  - [Index](Architecture/index)
+| Page | ABC |
+=========
+|🏠 | [Architecture](Architecture)|
