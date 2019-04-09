@@ -1,1 +1,1 @@
-🏠 - [[Architecture]Index]
+🏠 - [Architecture][]
